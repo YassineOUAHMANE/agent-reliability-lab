@@ -6,6 +6,12 @@ Most agent demos show a successful run. This project makes the difficult cases v
 
 > **Scope:** this is a deterministic evaluation harness, not a production autonomous agent. Costs are simulated units, faults are controlled, and results only describe the included benchmark set.
 
+## Visual overview
+
+![Agent Reliability Lab architecture: scenario fixtures flow through policy runners, a fault-injected tool sandbox and budget guard, then into metrics and JSON traces.](docs/architecture.svg)
+
+![Example benchmark comparison on the six synthetic fixtures: the resilient policy recovers all injected failures at a higher simulated cost than the cheap baseline.](docs/benchmark-preview.svg)
+
 ## Run it
 
 Requires Python 3.11+.

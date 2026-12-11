@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">Example benchmark run</title>
+  <desc id="description">On six synthetic scenarios, the cheap policy succeeds on two at mean cost 0.0183 units. The resilient policy succeeds on all six, recovers all four injected-fault tasks, and costs 0.08 units on average. Neither exceeds the budget.</desc>
+  <rect width="1200" height="420" rx="24" fill="#101a2d"/>
+  <text x="48" y="54" fill="#f7f9ff" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Example benchmark run</text>
+  <text x="48" y="82" fill="#9cacc6" font-family="Inter,system-ui,sans-serif" font-size="14">6 synthetic scenarios · 0.15 simulated-unit cap per task · not real-model performance</text>
+
+  <text x="48" y="144" fill="#dbe4f5" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">POLICY</text>
+  <text x="290" y="144" fill="#dbe4f5" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">EXACT-MATCH SUCCESS</text>
+  <text x="810" y="144" fill="#dbe4f5" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">MEAN COST</text>
+  <text x="1010" y="144" fill="#dbe4f5" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">BUDGET</text>
+
+  <text x="48" y="207" fill="#f7f9ff" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">cheap</text>
+  <rect x="290" y="179" width="360" height="32" rx="8" fill="#25324a"/>
+  <rect x="290" y="179" width="120" height="32" rx="8" fill="#f3a75d"/>
+  <text x="670" y="202" fill="#ffd7b1" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">2 / 6 · 33%</text>
+  <text x="810" y="202" fill="#f7f9ff" font-family="ui-monospace,monospace" font-size="17">0.0183 units</text>
+  <text x="1010" y="202" fill="#7ee0b1" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">0 violations</text>
+
+  <text x="48" y="275" fill="#f7f9ff" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">resilient</text>
+  <rect x="290" y="247" width="360" height="32" rx="8" fill="#25324a"/>
+  <rect x="290" y="247" width="360" height="32" rx="8" fill="#42cc9a"/>
+  <text x="670" y="270" fill="#8df0c4" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">6 / 6 · 100%</text>
+  <text x="810" y="270" fill="#f7f9ff" font-family="ui-monospace,monospace" font-size="17">0.0800 units</text>
+  <text x="1010" y="270" fill="#7ee0b1" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">0 violations</text>
+
+  <rect x="48" y="326" width="1104" height="54" rx="13" fill="#1d2b42"/>
+  <text x="70" y="359" fill="#dce8fa" font-family="Inter,system-ui,sans-serif" font-size="15">
+    Resilient: recovered 4 / 4 injected-fault tasks · higher quality at higher simulated cost
+  </text>
+</svg>

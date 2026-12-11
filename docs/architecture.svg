@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title description">
+  <title id="title">Agent Reliability Lab architecture</title>
+  <desc id="description">A scenario JSON fixture is validated and passed to cheap and resilient policies. The policies call deterministic tools through a fault simulator and budget guard. The evaluator writes metrics and per-call JSON traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8faff"/>
+      <stop offset="1" stop-color="#edf2ff"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#7183a5"/>
+    </marker>
+    <style>
+      .label { font: 700 17px Inter, ui-sans-serif, system-ui, sans-serif; fill: #15223a; }
+      .sub { font: 14px Inter, ui-sans-serif, system-ui, sans-serif; fill: #51617c; }
+      .cap { font: 700 12px Inter, ui-sans-serif, system-ui, sans-serif; letter-spacing: 1.4px; fill: #607294; }
+      .box { stroke: #ccd7eb; stroke-width: 1.5; rx: 16; }
+      .wire { fill: none; stroke: #7183a5; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="470" rx="26" fill="url(#bg)"/>
+  <text x="54" y="58" class="cap">DETERMINISTIC EVALUATION · NO MODEL OR API KEY REQUIRED</text>
+
+  <rect x="54" y="155" width="190" height="128" class="box" fill="#fff"/>
+  <text x="78" y="198" class="label">Scenario fixtures</text>
+  <text x="78" y="228" class="sub">JSON tasks, expected</text>
+  <text x="78" y="250" class="sub">answers, source costs</text>
+  <text x="78" y="272" class="sub">and injected faults</text>
+
+  <rect x="300" y="155" width="195" height="128" class="box" fill="#eaf0ff"/>
+  <text x="325" y="198" class="label">Policy runner</text>
+  <text x="325" y="228" class="sub">cheap baseline</text>
+  <text x="325" y="250" class="sub">resilient retry and</text>
+  <text x="325" y="272" class="sub">cross-check policy</text>
+
+  <rect x="553" y="104" width="230" height="227" class="box" fill="#fff"/>
+  <text x="578" y="145" class="label">Tool sandbox</text>
+  <rect x="578" y="166" width="180" height="52" rx="11" fill="#fff1df"/>
+  <text x="595" y="198" class="sub" style="font-weight:700;fill:#96520c">Fault injection</text>
+  <rect x="578" y="232" width="180" height="48" rx="11" fill="#f3efff"/>
+  <text x="598" y="262" class="sub" style="font-weight:700;fill:#654aa0">Hard budget guard</text>
+  <text x="578" y="309" class="sub">retry, verify, or stop</text>
+
+  <rect x="843" y="155" width="160" height="128" class="box" fill="#fff"/>
+  <text x="870" y="198" class="label">Evaluator</text>
+  <text x="870" y="228" class="sub">success · recovery</text>
+  <text x="870" y="250" class="sub">cost · abstention</text>
+  <text x="870" y="272" class="sub">budget invariants</text>
+
+  <rect x="1045" y="155" width="112" height="128" class="box" fill="#e5f7ef"/>
+  <text x="1065" y="198" class="label">JSON</text>
+  <text x="1065" y="228" class="sub">metrics</text>
+  <text x="1065" y="250" class="sub">+ traces</text>
+
+  <path d="M244 219H292" class="wire"/>
+  <path d="M495 219H545" class="wire"/>
+  <path d="M783 219H835" class="wire"/>
+  <path d="M1003 219H1037" class="wire"/>
+
+  <rect x="300" y="365" width="703" height="58" rx="14" fill="#fff" stroke="#d7dfed"/>
+  <text x="329" y="401" class="sub" style="font-size:15px">
+    Repeatable fixtures → compare policies → inspect every call and every failure
+  </text>
+</svg>
