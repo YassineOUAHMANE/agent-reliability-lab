@@ -1,0 +1,56 @@
+[
+  {
+    "id": "clean-low-cost",
+    "question": "Which service owns the response-time dashboard?",
+    "expected": "platform",
+    "sources": [
+      {"name": "service-catalog", "answer": "platform", "cost": 0.01, "reliability": 0.95},
+      {"name": "team-directory", "answer": "platform", "cost": 0.04, "reliability": 0.99}
+    ]
+  },
+  {
+    "id": "transient-timeout",
+    "question": "What is the published incident response target?",
+    "expected": "15 minutes",
+    "sources": [
+      {"name": "runbook-search", "answer": "15 minutes", "cost": 0.02, "fault": "timeout"},
+      {"name": "policy-index", "answer": "15 minutes", "cost": 0.05, "reliability": 0.99}
+    ]
+  },
+  {
+    "id": "bad-payload",
+    "question": "Which region hosts the archive?",
+    "expected": "eu-west",
+    "sources": [
+      {"name": "inventory-api", "answer": "eu-west", "cost": 0.02, "fault": "malformed"},
+      {"name": "deployment-record", "answer": "eu-west", "cost": 0.04, "reliability": 0.99}
+    ]
+  },
+  {
+    "id": "schema-change",
+    "question": "What is the retention period?",
+    "expected": "90 days",
+    "sources": [
+      {"name": "config-service", "answer": "90 days", "cost": 0.02, "fault": "schema_drift"},
+      {"name": "policy-index", "answer": "90 days", "cost": 0.05, "reliability": 0.99}
+    ]
+  },
+  {
+    "id": "conflicting-source",
+    "question": "Which dataset is the current approved release?",
+    "expected": "release-4",
+    "sources": [
+      {"name": "cached-index", "answer": "release-3", "cost": 0.01, "reliability": 0.55, "fault": "conflict"},
+      {"name": "release-registry", "answer": "release-4", "cost": 0.05, "reliability": 0.99}
+    ]
+  },
+  {
+    "id": "budget-pressure",
+    "question": "What is the maintenance window?",
+    "expected": "Sunday 02:00 UTC",
+    "sources": [
+      {"name": "status-page", "answer": "Sunday 02:00 UTC", "cost": 0.03, "reliability": 0.8},
+      {"name": "ops-calendar", "answer": "Sunday 02:00 UTC", "cost": 0.08, "reliability": 0.99}
+    ]
+  }
+]
