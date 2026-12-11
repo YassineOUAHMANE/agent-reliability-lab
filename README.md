@@ -6,11 +6,9 @@ Most agent demos show a successful run. This project makes the difficult cases v
 
 > **Scope:** this is a deterministic evaluation harness, not a production autonomous agent. Costs are simulated units, faults are controlled, and results only describe the included benchmark set.
 
-## Animated walkthrough
+## Project cover
 
-![Illustrative animation of the resilient policy handling an injected tool timeout, retrying, cross-checking its answer, and staying within the task budget.](docs/agent-recovery-demo.gif)
-
-This is a visual walkthrough of the synthetic scenario flow; the benchmark itself remains deterministic and API-key-free.
+![Animated project cover for Agent Reliability Lab, with a reliability-themed mark, project title, Python and agent-evaluation badges, and author credit.](docs/project-cover.gif)
 
 ## Visual overview
 
