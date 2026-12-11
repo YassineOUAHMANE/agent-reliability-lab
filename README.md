@@ -6,6 +6,12 @@ Most agent demos show a successful run. This project makes the difficult cases v
 
 > **Scope:** this is a deterministic evaluation harness, not a production autonomous agent. Costs are simulated units, faults are controlled, and results only describe the included benchmark set.
 
+## Animated walkthrough
+
+![Illustrative animation of the resilient policy handling an injected tool timeout, retrying, cross-checking its answer, and staying within the task budget.](docs/agent-recovery-demo.gif)
+
+This is a visual walkthrough of the synthetic scenario flow; the benchmark itself remains deterministic and API-key-free.
+
 ## Visual overview
 
 ![Agent Reliability Lab architecture: scenario fixtures flow through policy runners, a fault-injected tool sandbox and budget guard, then into metrics and JSON traces.](docs/architecture.svg)
